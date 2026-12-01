@@ -17,14 +17,17 @@ const json = await res.json();
 const rows = json?.SiteKit?.Statviewtype ?? [];   // adjust if the feed's shape differs
 const out = { updated: new Date().toISOString(), conferences: { Eastern: [], Western: [] } };
 
+const GAMES = 30;
 for (const r of rows) {
   const team = r.name || r.team_name;
   const conf = Object.keys(CONF).find(c => CONF[c].some(k => team?.includes(k)));
   if (!conf) continue;
-  out.conferences[conf].push({
-    team, gp:+r.games_played||0, w:+r.wins||0, l:+r.losses||0,
-    otl:+(r.ot_losses ?? r.overtime_losses)||0, gf:+r.goals_for||0, ga:+r.goals_against||0, pts:+r.points||0,
-  });
+  const gp = +r.games_played || 0;
+  const otw = +(r.overtime_wins ?? r.non_reg_wins) || 0;      // check these names against the feed
+  const w = +(r.regulation_wins ?? ((+r.wins || 0) - otw)) || 0;
+  const otl = +(r.ot_losses ?? r.overtime_losses) || 0;
+  const l = +r.losses || 0;
+  out.conferences[conf].push({ team, gp, gr: GAMES - gp, pts: +r.points || 0, w, otw, otl, l, record: `${w}-${otw}-${otl}-${l}` });
 }
 out.teams = Object.entries(out.conferences).flatMap(([conference, ts]) => ts.map(t => ({ conference, ...t })));
 writeFileSync("standings.json", JSON.stringify(out, null, 1));
