@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PWHL Standings</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap">
+<style>
+:root{--bg:#eef3f7;--panel:#fff;--ink:#10243a;--mute:#5b6f84;--line:#d5dee7;--east:#1f5fa8;--west:#b3282d;--cut:#10243a}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1722;--panel:#13263a;--ink:#e8eff6;--mute:#8fa4b8;--line:#25405a;--east:#6aa9ee;--west:#f08a8d;--cut:#e8eff6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 16px 48px}
+h1{font:700 44px/1 "Barlow Condensed",sans-serif;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 28px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:6px;margin-bottom:24px;overflow:hidden}
+h2{font:700 26px/1 "Barlow Condensed",sans-serif;margin:0;padding:16px 16px 12px;border-top:6px solid var(--c)}
+.wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;text-align:right;white-space:nowrap}th:nth-child(-n+2),td:nth-child(-n+2){text-align:left}
+th{font-weight:500;color:var(--mute);border-bottom:1px solid var(--line);font-size:14px}
+td{border-bottom:1px solid var(--line)}td:nth-child(2){font-weight:500}td:last-child{font-weight:700}
+tr.cutline td{border-bottom:2px solid var(--cut)}
+.note{color:var(--mute);font-size:14px;padding:10px 16px}
+</style></head><body><main>
+<h1>PWHL standings</h1>
+<p class="sub" id="sub">Loading…</p>
+<div id="out"></div>
+</main>
+<script>
+const COLS=[["GP","gp"],["W","w"],["L","l"],["OTL","otl"],["GF","gf"],["GA","ga"],["PTS","pts"]];
+const COLOR={Eastern:"var(--east)",Western:"var(--west)"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+fetch("standings.json?"+Date.now()).then(r=>r.json()).then(d=>{
+  const t=d.updated?new Date(d.updated).toLocaleString([], {dateStyle:"medium",timeStyle:"short"}):null;
+  document.getElementById("sub").textContent=t?"Updated "+t+" · Top 4 in each conference make the playoffs":"Season opens Dec. 5. Standings fill in after the first games.";
+  document.getElementById("out").innerHTML=Object.entries(d.conferences).map(([name,rows])=>{
+    rows=[...rows].sort((a,b)=>(b.pts??0)-(a.pts??0)||(b.w??0)-(a.w??0));
+    return `<section style="--c:${COLOR[name]||"var(--ink)"}"><h2>${esc(name)} Conference</h2><div class="wrap"><table>
+<thead><tr><th>#</th><th>Team</th>${COLS.map(c=>`<th>${c[0]}</th>`).join("")}</tr></thead><tbody>
+${rows.map((r,i)=>`<tr class="${i===3?"cutline":""}"><td>${i+1}</td><td>${esc(r.team)}</td>${COLS.map(c=>`<td>${esc(r[c[1]]??0)}</td>`).join("")}</tr>`).join("")}
+</tbody></table></div></section>`}).join("");
+}).catch(()=>{document.getElementById("sub").textContent="Couldn't load standings.json. Check that it's next to this page."});
+</script></body></html>

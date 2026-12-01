@@ -1,0 +1,23 @@
+name: Update standings
+on:
+  schedule:
+    - cron: "0 16 * * *"   # 11:00 AM Central during daylight time
+    - cron: "0 17 * * *"   # 11:00 AM Central during standard time
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/update.mjs
+        env:
+          PWHL_KEY: ${{ secrets.PWHL_KEY }}
+          PWHL_SEASON_ID: ${{ secrets.PWHL_SEASON_ID }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+      - run: |
+          git config user.name "standings-bot"; git config user.email "bot@users.noreply.github.com"
+          git add standings.json; git diff --cached --quiet || git commit -m "Update standings"; git push
