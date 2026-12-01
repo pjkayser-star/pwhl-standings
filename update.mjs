@@ -26,5 +26,6 @@ for (const r of rows) {
     otl:+(r.ot_losses ?? r.overtime_losses)||0, gf:+r.goals_for||0, ga:+r.goals_against||0, pts:+r.points||0,
   });
 }
+out.teams = Object.entries(out.conferences).flatMap(([conference, ts]) => ts.map(t => ({ conference, ...t })));
 writeFileSync("standings.json", JSON.stringify(out, null, 1));
 console.log("Wrote standings.json");
