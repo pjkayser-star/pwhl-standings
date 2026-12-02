@@ -1,287 +1,287 @@
 {
- "updated": null,
- "conferences": {
-  "Eastern": [
-   {
-    "team": "Boston Fleet",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "PWHL Hamilton",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "Montréal Victoire",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "New York Sirens",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "Ottawa Charge",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "Toronto Sceptres",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   }
-  ],
-  "Western": [
-   {
-    "team": "PWHL Detroit",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "PWHL Las Vegas",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "Minnesota Frost",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "PWHL San Jose",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "Seattle Torrent",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   },
-   {
-    "team": "Vancouver Goldeneyes",
-    "gp": 0,
-    "gr": 30,
-    "pts": 0,
-    "w": 0,
-    "otw": 0,
-    "otl": 0,
-    "l": 0,
-    "record": "0-0-0-0"
-   }
+  "updated": null,
+  "conferences": {
+    "Eastern": [
+      {
+        "team": "Boston Fleet",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Hamilton Havoc",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Montréal Victoire",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "New York Sirens",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Ottawa Charge",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Toronto Sceptres",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      }
+    ],
+    "Western": [
+      {
+        "team": "Detroit Clutch",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Vegas Vanguards",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Minnesota Frost",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "San Jose Sea Lions",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Seattle Torrent",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      },
+      {
+        "team": "Vancouver Goldeneyes",
+        "gp": 0,
+        "gr": 30,
+        "pts": 0,
+        "w": 0,
+        "otw": 0,
+        "otl": 0,
+        "l": 0,
+        "record": "0-0-0-0"
+      }
+    ]
+  },
+  "teams": [
+    {
+      "conference": "Eastern",
+      "team": "Boston Fleet",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Eastern",
+      "team": "Hamilton Havoc",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Eastern",
+      "team": "Montréal Victoire",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Eastern",
+      "team": "New York Sirens",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Eastern",
+      "team": "Ottawa Charge",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Eastern",
+      "team": "Toronto Sceptres",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Western",
+      "team": "Detroit Clutch",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Western",
+      "team": "Vegas Vanguards",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Western",
+      "team": "Minnesota Frost",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Western",
+      "team": "San Jose Sea Lions",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Western",
+      "team": "Seattle Torrent",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    },
+    {
+      "conference": "Western",
+      "team": "Vancouver Goldeneyes",
+      "gp": 0,
+      "gr": 30,
+      "pts": 0,
+      "w": 0,
+      "otw": 0,
+      "otl": 0,
+      "l": 0,
+      "record": "0-0-0-0"
+    }
   ]
- },
- "teams": [
-  {
-   "conference": "Eastern",
-   "team": "Boston Fleet",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Eastern",
-   "team": "PWHL Hamilton",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Eastern",
-   "team": "Montréal Victoire",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Eastern",
-   "team": "New York Sirens",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Eastern",
-   "team": "Ottawa Charge",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Eastern",
-   "team": "Toronto Sceptres",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Western",
-   "team": "PWHL Detroit",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Western",
-   "team": "PWHL Las Vegas",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Western",
-   "team": "Minnesota Frost",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Western",
-   "team": "PWHL San Jose",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Western",
-   "team": "Seattle Torrent",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  },
-  {
-   "conference": "Western",
-   "team": "Vancouver Goldeneyes",
-   "gp": 0,
-   "gr": 30,
-   "pts": 0,
-   "w": 0,
-   "otw": 0,
-   "otl": 0,
-   "l": 0,
-   "record": "0-0-0-0"
-  }
- ]
 }
