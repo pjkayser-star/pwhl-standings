@@ -7,7 +7,7 @@ if (hour !== 11 && !process.env.FORCE) { console.log("Not 11 AM Central, skippin
 
 const CONF = {
   Eastern: ["Boston","Hamilton","Montréal","Montreal","New York","Ottawa","Toronto"],
-  Western: ["Detroit","Las Vegas","Minnesota","San Jose","Seattle","Vancouver"],
+  Western: ["Detroit","Vegas","Minnesota","San Jose","Seattle","Vancouver"],
 };
 const url = `https://lscluster.hockeytech.com/feed/index.php?feed=modulekit&view=statviewtype&type=standings&key=${process.env.PWHL_KEY}&client_code=pwhl&season_id=${process.env.PWHL_SEASON_ID}&fmt=json`;
 
