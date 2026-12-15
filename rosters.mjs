@@ -26,9 +26,13 @@ async function yearsInLeague(id) {
   } catch { return hit?.years ?? null; }
 }
 
+const hk = (await feed({ view:"teamsbyseason", season_id:SEASON() })).Teamsbyseason ?? [];   // check view name against the feed
+const keyOf = n => (n ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const hkId = name => hk.find(h => keyOf(h.name ?? h.city).includes(keyOf(name).split(" ").slice(0,-1).join(" ")) || keyOf(name).includes(keyOf(h.city)))?.id;
+
 const index = [];
 for (const t of standings.teams) {
-  const roster = (await feed({ view:"roster", team_id:t.team_id, season_id:SEASON() })).Roster ?? [];
+  const roster = (await feed({ view:"roster", team_id:hkId(t.team), season_id:SEASON() })).Roster ?? [];
   const players = [];
   for (const p of roster) {
     const id = p.player_id, name = p.name || `${p.first_name} ${p.last_name}`;
@@ -36,8 +40,8 @@ for (const t of standings.teams) {
       shoots: p.shoots ?? p.catches ?? null, birthdate: p.birthdate ?? null, years_in_league: await yearsInLeague(id), season_stats: stats[id] ?? null });
   }
   const file = `data/teams/${slug(t.team)}.json`;
-  const { conference, team_id, team, ...teamStats } = t;
-  writeFileSync(file, JSON.stringify({ updated: standings.updated, team, team_id, conference, season_stats: teamStats, roster: players }, null, 1));
+  const { conference, espn_id, team, ...teamStats } = t;
+  writeFileSync(file, JSON.stringify({ updated: standings.updated, team, team_id: hkId(team), conference, season_stats: teamStats, roster: players }, null, 1));
   index.push({ team, conference, file });
   console.log(`Wrote ${file} (${players.length} players)`);
 }
