@@ -17,9 +17,14 @@ const entries = [];
   (node.children ?? []).forEach(walk);
 })(json);
 
-if (!entries.length) { console.log("ESPN returned no standings; leaving standings.json unchanged."); }
+if (!entries.length) {
+  // Keep the old standings, but stamp the file so you can tell the job ran and why nothing changed.
+  console.log("ESPN returned no standings; keeping existing data.");
+  const old = existsSync("standings.json") ? JSON.parse(readFileSync("standings.json", "utf8")) : {};
+  writeFileSync("standings.json", JSON.stringify({ ...old, checked: new Date().toISOString(), status: "ESPN returned no standings" }, null, 1));
+}
 else {
-  const out = { updated: new Date().toISOString(), source: "ESPN", conferences: { Eastern: [], Western: [] } };
+  const out = { updated: new Date().toISOString(), checked: new Date().toISOString(), status: "ok", source: "ESPN", conferences: { Eastern: [], Western: [] } };
   const seen = new Set();
   for (const e of entries) {
     const team = e.team?.displayName ?? e.team?.name, conf = confOf(team);
