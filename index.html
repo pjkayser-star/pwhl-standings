@@ -31,7 +31,8 @@ const COLOR={Eastern:"var(--east)",Western:"var(--west)"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("standings.json?"+Date.now()).then(r=>r.json()).then(d=>{
   const t=d.updated?new Date(d.updated).toLocaleString([], {dateStyle:"medium",timeStyle:"short"}):null;
-  document.getElementById("sub").textContent=t?"Updated "+t+" · Top 4 in each conference make the playoffs":"Season opens Dec. 5. Standings fill in after the first games.";
+  const c=d.checked?new Date(d.checked).toLocaleString([], {dateStyle:"medium",timeStyle:"short"}):null;
+  document.getElementById("sub").textContent=t?"Updated "+t+" · Top 4 in each conference make the playoffs":c?"Last checked "+c+" · "+(d.status||"No standings available yet"):"No standings loaded yet. The daily update hasn't run.";
   document.getElementById("out").innerHTML=Object.entries(d.conferences).map(([name,rows])=>{
     rows=[...rows].sort((a,b)=>(b.pts??0)-(a.pts??0)||(b.w??0)+(b.otw??0)-(a.w??0)-(a.otw??0));
     return `<section style="--c:${COLOR[name]||"var(--ink)"}"><h2>${esc(name)} Conference</h2><div class="wrap"><table>
